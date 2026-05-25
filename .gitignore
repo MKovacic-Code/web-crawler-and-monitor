@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# App Settings & Config
+app_settings.json
+monitors_config.json
+
+# Downloaded content
+downloaded-sites/
+temp_test_dir/
+temp_crawl_site/
+temp_crawl_out/
+
+# OS/IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
